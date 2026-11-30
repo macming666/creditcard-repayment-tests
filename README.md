@@ -8,3 +8,5 @@
 
 ## 技术点
 - 使用 `pytest.mark.parametrize` 实现数据驱动测试。
+## AI 辅助测试
+- 使用 Python + OpenAI SDK 调用 DeepSeek 大模型 API，辅助生成业务测试用例。
