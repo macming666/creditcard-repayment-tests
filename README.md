@@ -13,3 +13,5 @@
 ## AI 大模型评测
 - 使用 DeepEval 框架对大模型的输出进行“幻觉（Hallucination）”评估。
 - 构建了基于金融知识库（Context）的测试用例，通过 LLM-as-a-Judge 自动打分，识别模型回答是否与事实相悖。
+- 使用 Python 调用大模型，验证 Agent 工具调用意图及异常兜底策略。
+
